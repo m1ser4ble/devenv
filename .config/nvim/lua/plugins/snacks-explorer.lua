@@ -13,6 +13,9 @@
 
 return {
   "folke/snacks.nvim",
+  init = function()
+    vim.env.PATH = vim.fn.stdpath("data") .. "/mason/bin:" .. vim.env.PATH
+  end,
   -- picker (explorer/fuzzy finder 공용) 에서 PageDown/PageUp 매핑.
   -- snacks 는 기본적으로 <PageDown>/<PageUp> 을 매핑하지 않아서
   -- nvim 기본 <C-f>/<C-b> fallthrough 가 picker 의 가상 커서와 충돌해
