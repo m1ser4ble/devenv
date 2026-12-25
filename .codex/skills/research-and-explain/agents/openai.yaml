@@ -1,0 +1,4 @@
+interface:
+  display_name: "자료 조사와 원리 설명"
+  short_description: "근거를 확인하고 하나의 예시를 따라 동작 원리와 차이를 설명합니다"
+  default_prompt: "$research-and-explain 이 주제를 조사하고, 실제 사례를 따라가며 어떻게 동작하는지 이해할 수 있게 설명해줘."

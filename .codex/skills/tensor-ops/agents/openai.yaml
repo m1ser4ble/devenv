@@ -1,0 +1,4 @@
+interface:
+  display_name: "텐서 연산 시각화"
+  short_description: "입력 격자부터 출력 원소까지 텐서 연산을 그림과 수치로 설명합니다"
+  default_prompt: "$tensor-ops 이 텐서 연산에서 출력 한 칸이 어떤 입력값으로 계산되는지 그림과 작은 수치 예제로 설명해줘."

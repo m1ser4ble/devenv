@@ -20,3 +20,17 @@ brew install nvim
 
 # Install Tmux Plugin Manager
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+
+# Link the two Codex skills from this checkout (run from the repo root).
+sh .codex/install-skills.sh
+
+# Optional macOS sync with origin/master every 5 minutes while logged in.
+# This publishes edits to the six listed skill files to the PUBLIC repository.
+# New files and deletions require manual review. Use an SSH origin.
+# Staged work, other branches, and conflicting edits pause sync. Resolve with Git.
+# Re-run the installer to update the locally installed sync script.
+# sh .codex/install-skills.sh --auto
+# Manual sync: sh .codex/sync-skills.sh "$(git remote get-url origin)"
+# Log: ~/Library/Logs/com.m1ser4ble.devenv.skills.log
+# Disable: launchctl bootout "gui/$(id -u)/com.m1ser4ble.devenv.skills"
+# Then remove ~/Library/LaunchAgents/com.m1ser4ble.devenv.skills.plist
